@@ -150,14 +150,14 @@ export const PRODUCTS: Product[] = [
       {
         id: 2,
         name: "Stage",
-        site: { href: "https://185.70.251.76/motorcycles", icon: Code2 },
-        strapi: { href: "http://185.70.251.76:1337/admin" },
+        site: { href: "https://stage.metro.co.il/motorcycles", icon: Code2 },
+        strapi: { href: "https://stage.metro.co.il/admin" },
         accent: "from-amber-500 to-orange-500",
       },
       {
         id: 3,
         name: "Dev",
-        site: { href: "https://185.70.251.112/motorcycles", icon: Code2 },
+        site: { href: "https://dev.metro.co.il/motorcycles", icon: Code2 },
         strapi: { href: "http://185.70.251.112:1337/admin" },
         accent: "from-sky-500 to-indigo-500",
       },
