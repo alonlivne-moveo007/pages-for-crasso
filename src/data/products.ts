@@ -1,6 +1,7 @@
 import {
   Globe, Code2, Car, Bike, Layers, Smartphone,
   Briefcase, Wrench, Bug, BarChart2, Tag, ShoppingBag, Image, Eye, Cloud, Snowflake, Zap, Settings, Store, Apple, Landmark,
+  GraduationCap,
 } from "lucide-react";
 import type { Product } from "../types";
 import freesbeLogo from "../assets/freesbe.svg";
@@ -295,6 +296,12 @@ export const PRODUCTS: Product[] = [
         name: "Snowflake",
         site: { href: "https://app.snowflake.com/a6103199600571/freesbe/#/homepage", icon: Snowflake },
         accent: "from-cyan-500 to-sky-500",
+      },
+      {
+        id: 8,
+        name: "Onboarding",
+        site: { href: "https://freesbe-welcome.vercel.app/", icon: GraduationCap },
+        accent: "from-emerald-500 to-teal-500",
       },
     ],
     column: 2,
